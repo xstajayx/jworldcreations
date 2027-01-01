@@ -1,3 +1,4 @@
+document.documentElement.classList.add('js');
 (() => {
   const menuToggle = document.getElementById('menuToggle');
   const primaryNav = document.getElementById('primaryNav');

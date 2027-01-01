@@ -1,54 +1,31 @@
-# J World Creations Website
+# JWorld Creations project hub
 
-A lightweight, multi-page static website for **jworldcreations.com**.
+A framework-free central website for https://jworldcreations.com, showcasing existing public projects: EV Revival Local, Silent Hello, Darts Master, Overrun and Message Media Space.
 
-This site acts as the umbrella landing page for independent projects by J World Creations, including:
-- EV Revival
-- Darts Master
-- Overrun
+## Content and navigation
 
-## Site structure
+- `index.html`: overview and all five public project cards.
+- `projects.html`: public project directory.
+- `about.html`, `contact.html`: creator and project-enquiry information.
+- `help-legal.html`, `privacy.html`, `terms.html`, `business-information.html`: existing legal and contact routes.
+- `style.css`, `script.js`: responsive navigation, keyboard support and shared appearance. No framework, remote font, advertising tracker or new paid dependency.
 
-- `index.html` — main landing page with hero, featured projects, about summary, and CTA.
-- `projects.html` — expanded list of all current projects.
-- `about.html` — background and purpose of J World Creations.
-- `contact.html` — simple contact page and support expectations note.
-- `privacy.html` — umbrella privacy information for the website itself.
-- `terms.html` — umbrella terms for website use.
-- `style.css` — shared styles for all pages.
-- `script.js` — lightweight JavaScript for mobile navigation, year in footer, and back-to-top button.
-- `assets/favicon.svg` — placeholder favicon/logo.
+Future media output belongs in the existing project-card pattern **only after it has a public release and a working public URL**. Then update the homepage and project directory together, check metadata and links, and add a sitemap entry only if there is a real new page. Do not publish empty media navigation, placeholders or unreleased projects.
 
-## Deploying to GitHub Pages
+## Build without disclosing personal details
 
-1. In **Settings → Secrets and variables → Actions**, add repository secrets
-   `JWORLD_OPERATOR_NAME` and `JWORLD_BUSINESS_ADDRESS`. Enter the approved legal
-   name and the approved address on separate lines in the address secret,
-   without the country line. The build appends United Kingdom.
-2. With release approval, set **Settings → Pages → Build and deployment →
-   Source** to **GitHub Actions**. Retain the existing custom domain and HTTPS.
-3. Merge the approved release to `main`, or run **Deploy JWorldCreations Pages**
-   from `main` in **Actions** if already merged. The workflow sets
-   `JWORLD_PUBLISH_DISCLOSURE=1` and fails before upload if details are missing.
-4. Verify the published Business Information page and privacy policy. Keep
-   the disclosure out of screenshots, logs and issue or pull request text.
+```sh
+node tools/build-public.mjs /absolute/path/to/an-empty-output-directory-outside-this-repo
+```
 
-## Notes
+The review build omits private business details. The existing approved release build uses repository secrets `JWORLD_OPERATOR_NAME`, `JWORLD_BUSINESS_ADDRESS` and `JWORLD_PUBLISH_DISCLOSURE=1`. Never commit their values or put them in screenshots, logs or PR descriptions. Business Information and privacy/contact routes remain available.
 
-- This is intentionally framework-free (plain HTML/CSS/JS) for speed, simplicity, and GitHub Pages compatibility.
-- The structure is easy to expand with future project pages and additional sections.
+## Coordinated release — approval required
 
-### Business disclosure release
+Archive branch: `archive/pre-cloud-retirement-2027-01-01`, preserving the exact original site tree from `005caf170dde07acc6b8cce65fea576f3006e50f`.
 
-The public source contains the Business Information page, a central footer link,
-and the business contact email. Keep the approved personal details out of Git.
-To stage a release artifact after the owner approves the disclosure, supply
-`JWORLD_OPERATOR_NAME`, `JWORLD_BUSINESS_ADDRESS` (multiline, without the
-country line) and `JWORLD_PUBLISH_DISCLOSURE=1` through private build settings.
-Run `node tools/build-public.mjs <empty-output-directory-outside-the-repo>`.
-Names and addresses are rendered only in `business-information.html`. Without
-the flag the review artifact omits personal details. The page is accessible
-without an account, and its noindex directive cannot guarantee privacy.
+GitHub Pages currently reports branch-based publication from `main`, while `.github/workflows/deploy-public-pages.yml` defines an artifact build that injects approved business disclosure. HTTPS enforcement is reported off. These settings have **not** been changed. The owner must approve a coherent release configuration and verify HTTPS and any existing advertising-verification URLs before publishing. Retain CNAME, domain and approved private disclosure settings.
 
-Branch-based deployment does not run this build. Keep transactional disclosures
-and release configuration out of public source history.
+The coordinated EV website PR targets `xstajayx/ev-revival-web`. Its existing ESP32 installer URL remains unchanged. Local browser regression is documented in that repository's `tools/website-regression.py` and `docs/WEBSITE-REORGANISATION.md`.
+
+No automatic deployment is authorised. Feature/archive commits skip hosted CI; local builds and focused browser/link checks provide review evidence. Do not merge or deploy without explicit owner approval.
