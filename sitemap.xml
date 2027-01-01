@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jworldcreations.com/</loc></url>
-  <url><loc>https://jworldcreations.com/about.html</loc></url>
-  <url><loc>https://jworldcreations.com/projects.html</loc></url>
-  <url><loc>https://jworldcreations.com/contact.html</loc></url>
-  <url><loc>https://jworldcreations.com/privacy.html</loc></url>
-  <url><loc>https://jworldcreations.com/terms.html</loc></url>
+  <!-- Canonical portfolio and legal pages only; external project destinations are not sitemap entries. -->
+  <url>
+    <loc>https://jworldcreations.com/</loc>
+  </url>
+  <url>
+    <loc>https://jworldcreations.com/projects.html</loc>
+  </url>
+  <url>
+    <loc>https://jworldcreations.com/about.html</loc>
+  </url>
+  <url>
+    <loc>https://jworldcreations.com/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://jworldcreations.com/help-legal.html</loc>
+  </url>
+  <url>
+    <loc>https://jworldcreations.com/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://jworldcreations.com/terms.html</loc>
+  </url>
 </urlset>

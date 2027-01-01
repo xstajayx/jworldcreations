@@ -1,0 +1,59 @@
+{
+  "browser": [
+    {
+      "width": 360,
+      "four_cards": true,
+      "message_media_link_removed": true,
+      "balanced_grid": true,
+      "overflow": false,
+      "page_errors": 0
+    },
+    {
+      "width": 600,
+      "four_cards": true,
+      "message_media_link_removed": true,
+      "balanced_grid": true,
+      "overflow": false,
+      "page_errors": 0
+    },
+    {
+      "width": 1440,
+      "four_cards": true,
+      "message_media_link_removed": true,
+      "balanced_grid": true,
+      "overflow": false,
+      "page_errors": 0
+    }
+  ],
+  "sitemaps": [
+    {
+      "repository": "jworldcreations",
+      "canonical_indexable_urls": [
+        "https://jworldcreations.com/",
+        "https://jworldcreations.com/projects.html",
+        "https://jworldcreations.com/about.html",
+        "https://jworldcreations.com/contact.html",
+        "https://jworldcreations.com/help-legal.html",
+        "https://jworldcreations.com/privacy.html",
+        "https://jworldcreations.com/terms.html"
+      ],
+      "preview_sitemap_matches_source": true
+    },
+    {
+      "repository": "ev-revival-web",
+      "canonical_indexable_urls": [
+        "https://ev.jworldcreations.com/ev-revival-local.html",
+        "https://ev.jworldcreations.com/support.html",
+        "https://ev.jworldcreations.com/about.html",
+        "https://ev.jworldcreations.com/help-legal.html",
+        "https://ev.jworldcreations.com/privacy.html",
+        "https://ev.jworldcreations.com/terms.html",
+        "https://ev.jworldcreations.com/cookies.html"
+      ],
+      "preview_sitemap_matches_source": true
+    }
+  ],
+  "message_media_site_modified": false,
+  "firmware_modified": false,
+  "production_modified": false
+}

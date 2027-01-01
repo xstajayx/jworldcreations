@@ -1,0 +1,45 @@
+{
+  "scope": "JWorld PR #5 owner visual refinements only",
+  "browser": [
+    {
+      "width": 360,
+      "pages_checked": 7,
+      "overflow": false,
+      "page_errors": 0,
+      "footer_contact_only": true,
+      "requested_description_exact": true,
+      "message_categories_present": true,
+      "message_link_matches_published_pages_url": true
+    },
+    {
+      "width": 1440,
+      "pages_checked": 7,
+      "overflow": false,
+      "page_errors": 0,
+      "footer_contact_only": true,
+      "requested_description_exact": true,
+      "message_categories_present": true,
+      "message_link_matches_published_pages_url": true
+    }
+  ],
+  "message_media_destination": {
+    "live": {
+      "verified": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    "github_pages": {
+      "status": "built",
+      "html_url": "https://xstajayx.github.io/message-media-space/",
+      "cname": null,
+      "https_enforced": true,
+      "source": {
+        "branch": "main",
+        "path": "/"
+      }
+    }
+  },
+  "stylesheet_and_navigation_javascript_unchanged": true,
+  "ev_website_unchanged": true,
+  "message_media_site_unchanged": true,
+  "production_changed": false
+}
