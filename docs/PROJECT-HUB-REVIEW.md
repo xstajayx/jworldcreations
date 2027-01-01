@@ -2,7 +2,7 @@
 
 This is a coordinated change with `xstajayx/ev-revival-web` branch `feature/local-only-cloud-retirement`. The full evidence and release assessment is in that branch's `docs/WEBSITE-REORGANISATION.md`.
 
-- The five cards link only to existing public projects. No unfinished media section or new product claim is published.
+- The four cards link only to existing public projects. No unfinished media section or new product claim is published.
 - Archive: `archive/pre-cloud-retirement-2027-01-01` (original file tree from main `005caf170dde07acc6b8cce65fea576f3006e50f`). No old page path is deleted.
 - Responsive layouts and navigation are checked locally at 360, 768 and 1440 pixels, including keyboard/Escape and JavaScript-disabled navigation. Existing privacy, ICO, terms, business disclosure and support contact are retained.
 - No new analytics, advertising scripts, remote fonts, paid services or dependencies are introduced. No other project/domain or retired cloud infrastructure is modified.
@@ -19,3 +19,9 @@ The approved layout, stylesheet and navigation JavaScript are unchanged. The hom
 Message Media Space uses the owner's exact description and the button **Explore Message Media Space**, alongside mini-games, fun/pranks, seasonal activities and Christmas calendars, creative experiments, interactive tools and small projects. Its existing destination matches GitHub Pages' published URL, is marked built and has HTTPS enforcement enabled. A direct live probe remains blocked by the development network; this is not a finding that the destination is unavailable. No Message Media Space content or setting was changed.
 
 Focused browser checks passed on seven pages at 360 and 1440 pixels, covering the exact description/button, category wording, footer contact, navigation and absence of overflow/page errors. Only the JWorld review artifact/screenshots were refreshed. EV website files, its protected installer/firmware/compliance materials and PR #45 remain unchanged. No full firmware suite or hosted Actions run was needed.
+
+## Current owner decision: project link removed
+
+Message Media Space has been removed from the homepage, project directory and public metadata for now. Its own site/content is untouched. Earlier visual-refinement evidence describes the previous five-card version; the current portfolio has four cards. Necessary footer/legal contact information remains.
+
+Both coordinated sitemaps were refreshed and checked against their canonical, indexable pages. The valid seven URLs in each were retained: external project destinations were never sitemap entries. No fabricated last-modified dates, retired Cloud URLs or archived pages were added.

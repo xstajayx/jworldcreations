@@ -433,3 +433,7 @@ html { scroll-padding-top:6rem; }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition:none !important; } }
 
 @media(max-width:760px) { .nav-wrap { flex-wrap:wrap; } .primary-nav { width:100%; } .js .primary-nav { width:auto; } }
+
+/* Keep the four-project portfolio balanced after the temporary removal. */
+@media (min-width:761px) { .project-card { grid-column:span 3; } }
+@media (min-width:481px) and (max-width:760px) { .project-card:first-child { grid-column:span 1; } }

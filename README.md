@@ -1,10 +1,10 @@
 # JWorld Creations project hub
 
-A framework-free central website for https://jworldcreations.com, showcasing existing public projects: EV Revival Local, Silent Hello, Darts Master, Overrun and Message Media Space.
+A framework-free central website for https://jworldcreations.com, showcasing existing public projects: EV Revival Local, Silent Hello, Darts Master and Overrun.
 
 ## Content and navigation
 
-- `index.html`: overview and all five public project cards.
+- `index.html`: overview and all four public project cards.
 - `projects.html`: public project directory.
 - `about.html`, `contact.html`: creator information and necessary administrative, privacy and legal contact details.
 - `help-legal.html`, `privacy.html`, `terms.html`, `business-information.html`: existing legal and contact routes.
