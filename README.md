@@ -6,7 +6,7 @@ A framework-free central website for https://jworldcreations.com, showcasing exi
 
 - `index.html`: overview and all five public project cards.
 - `projects.html`: public project directory.
-- `about.html`, `contact.html`: creator and project-enquiry information.
+- `about.html`, `contact.html`: creator information and necessary administrative, privacy and legal contact details.
 - `help-legal.html`, `privacy.html`, `terms.html`, `business-information.html`: existing legal and contact routes.
 - `style.css`, `script.js`: responsive navigation, keyboard support and shared appearance. No framework, remote font, advertising tracker or new paid dependency.
 
